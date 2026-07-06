@@ -1,0 +1,125 @@
+.post-hero {
+  height: 340px;
+  overflow: hidden;
+}
+
+.post-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.post-layout {
+  display: grid;
+  grid-template-columns: 2.4fr 1fr;
+  gap: 2.5rem;
+  padding: 2.8rem 0 4rem;
+}
+
+.back-link {
+  display: inline-block;
+  color: #6a6f85;
+  text-decoration: none;
+  font-size: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+
+.back-link:hover {
+  color: var(--accent);
+}
+
+.post-content .tag {
+  display: inline-block;
+  background: #eef0ff;
+  color: #4c4ff2;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.4rem;
+  margin-bottom: 0.8rem;
+}
+
+.post-content h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+  line-height: 1.25;
+}
+
+.post-meta {
+  color: #8a8fa3;
+  font-size: 0.9rem;
+  margin-bottom: 1.6rem;
+}
+
+.post-lead {
+  font-size: 1.1rem;
+  color: var(--text-dark);
+  font-weight: 500;
+  line-height: 1.7;
+  margin-bottom: 1.3rem;
+}
+
+.post-body {
+  color: #4a4e60;
+  line-height: 1.8;
+  margin-bottom: 1.3rem;
+}
+
+blockquote {
+  border-left: 4px solid var(--accent);
+  padding: 0.6rem 1.2rem;
+  margin: 1.8rem 0;
+  color: #3d3f52;
+  font-style: italic;
+  background: #f8f8fc;
+  border-radius: 0.4rem;
+}
+
+.related-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.related-list a {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+  color: var(--text-dark);
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.related-list img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  flex-shrink: 0;
+}
+
+.related-list a:hover {
+  color: var(--accent);
+}
+
+.muted {
+  color: #9a9ea9;
+  font-size: 0.88rem;
+}
+
+@media (max-width: 1000px) {
+  .post-layout {
+    grid-template-columns: 1fr;
+  }
+  .post-hero {
+    height: 220px;
+  }
+}
